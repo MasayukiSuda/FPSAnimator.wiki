@@ -47,7 +47,7 @@ This time a ParabolicMotion animation that describes the parabolic().
                 .bottomHitCallback(new AnimCallBack() {
                     @Override
                     public void call() {
-                        // canvasの底にヒットしたらremoveされる。
+                        // It remove Once you hit the canvas at the bottom .
                         mFPSTextureView.removeChild(bitmapDisplay);
                     }
                 })
@@ -80,4 +80,3 @@ This time a ParabolicMotion animation that describes the parabolic().
 |bottomHitCallback(AnimCallBack animCallBack) | Set callback when responding to a bottom base. |
 |leftHitCallback(AnimCallBack animCallBack) | Set callback when responding to a left side. |
 |rightHitCallback(AnimCallBack animCallBack) | Set callback when responding to a wall of right. |
-
